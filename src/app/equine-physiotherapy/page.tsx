@@ -143,7 +143,7 @@ export default function EquinePhysiotherapyPage() {
           </div>
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[24px] lg:mt-12">
             <Image
-              src="https://manninvp-com.lhr.stackstaging.com/wp-content/uploads/2022/03/eqine-03.jpeg"
+              src="/images/eqine-03.jpeg"
               alt="A horse being assessed during an equine physiotherapy session"
               fill
               sizes="(min-width: 1024px) 45vw, 90vw"

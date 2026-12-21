@@ -31,7 +31,7 @@ export function Header() {
       <div className="container-page flex h-28 items-center justify-between gap-4 sm:h-32">
         <Link href="/" className="flex items-center gap-2" aria-label={`${siteConfig.businessName} — Home`}>
           <Image
-            src="/logo/new-logo.png"
+            src="/logo/logo.png"
             alt={siteConfig.businessName}
             width={300}
             height={70}

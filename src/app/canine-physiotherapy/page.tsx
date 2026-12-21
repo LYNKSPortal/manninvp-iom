@@ -157,7 +157,7 @@ export default function CaninePhysiotherapyPage() {
           </div>
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[24px] lg:mt-12">
             <Image
-              src="https://manninvp-com.lhr.stackstaging.com/wp-content/uploads/2022/02/gi-029.jpg"
+              src="/images/canine-treatment.jpg"
               alt="A dog being assessed during a canine physiotherapy session"
               fill
               sizes="(min-width: 1024px) 45vw, 90vw"

@@ -29,26 +29,19 @@ export const siteConfig = {
   },
 
   /**
-   * TODO (content review): historical source material refers to the
-   * practitioner as both "Gemma Giles" and "Gemma Harland", and lists
-   * several different qualification strings:
-   *   - RVN PgD A.Phys
-   *   - RVN Dip A.phys MIAAT IRVAP
-   *   - RVN PgD A.Phys MIAAT
-   * Defaulting temporarily to "Gemma Harland" / "RVN PgD A.Phys MIAAT".
-   * Verify practitioner name, qualifications and professional
-   * memberships with the business owner before launch.
+   * Practitioner details confirmed by the business owner: Gemma Giles.
    */
   practitioner: {
-    name: "Gemma Harland",
-    qualifications: "RVN PgD A.Phys MIAAT",
+    name: "Gemma Giles",
+    qualifications: "RVN PgD A.Phys",
     yearsExperience: 21,
     registrations: [
       "Registered Veterinary Nurse (RVN)",
       "Royal College of Veterinary Surgeons (RCVS) registered",
     ],
     memberships: [
-      "Member of the Institute of Animal Physiotherapists (MIAAT)",
+      "Member of the International Association of Animal Therapists (IAAT)",
+      "Insurance company approved",
     ],
     bio: [
       "Gemma is a qualified Veterinary Physiotherapist with postgraduate physiotherapy qualifications and more than 21 years of experience across the veterinary sector.",

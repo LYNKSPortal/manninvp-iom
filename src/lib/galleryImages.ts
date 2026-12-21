@@ -4,8 +4,7 @@ export type GalleryImage = {
   alt: string;
 };
 
-const BASE_URL =
-  "https://manninvp-com.lhr.stackstaging.com/wp-content/uploads/2022/02";
+const BASE_URL = "/gallery";
 
 /**
  * Gallery source filenames, de-duplicated: the original asset set

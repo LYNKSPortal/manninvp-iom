@@ -12,7 +12,7 @@ export function PractitionerSection() {
       <Container className="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-16">
         <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-[24px] lg:max-w-none">
           <Image
-            src="https://manninvp-com.lhr.stackstaging.com/wp-content/uploads/2022/02/gi-031.jpg"
+            src="/images/equine-stable.jpg"
             alt={`${practitioner.name}, Veterinary Physiotherapist`}
             fill
             sizes="(min-width: 1024px) 45vw, 90vw"

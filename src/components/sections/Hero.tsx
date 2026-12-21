@@ -11,9 +11,9 @@ export function Hero() {
         fill
         priority
         sizes="100vw"
-        className="object-cover"
+        className="object-cover object-[72%_center] sm:object-center"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/55 to-black/20 sm:from-black/80 sm:via-black/50 sm:to-black/10" />
+      <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/45 to-black/10 sm:from-black/80 sm:via-black/50 sm:to-black/10" />
       <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
 
       <Container className="relative py-16 sm:py-20 lg:py-28">

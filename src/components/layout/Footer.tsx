@@ -13,7 +13,7 @@ export function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
             <Image
-              src="https://manninvp-com.lhr.stackstaging.com/wp-content/uploads/2022/02/mvp-white-logo.png"
+              src="/images/logo-white.png"
               alt={siteConfig.businessName}
               width={190}
               height={58}
