@@ -1,9 +1,5 @@
 /**
  * Central site configuration for Mannin Veterinary Physiotherapy.
- *
- * IMPORTANT: Several values below are placeholders pending final
- * confirmation from the business owner. Search this file (and
- * `content-review.md` in the project root) for "TODO" before launch.
  */
 
 export const siteConfig = {
@@ -15,6 +11,7 @@ export const siteConfig = {
   phone: "07624 315127",
   phoneIntl: "+44 7624 315127",
   phoneHref: "tel:+447624315127",
+  whatsappHref: "https://wa.me/447624315127",
   email: "vetphysioiom@gmail.com",
   emailHref: "mailto:vetphysioiom@gmail.com",
 
@@ -70,33 +67,24 @@ export const siteConfig = {
   ],
   manxHolidaysNote: "Manx Holidays: please check social media for updates.",
 
-  /**
-   * TODO (content review): source documentation contains conflicting
-   * cancellation wording (a fixed £30 fee vs. a 50% charge for less
-   * than 48 hours' notice). Do not resolve this silently — confirm the
-   * final wording with the business owner before launch.
-   */
   caninePricing: {
-    initial: { label: "Initial consultation and physiotherapy treatment", price: "£70", note: "Up to 2 hours" },
-    followUp: { label: "Follow-up / routine physiotherapy treatment", price: "£60" },
+    initial: { label: "Initial consultation and physiotherapy treatment", price: "£85", note: "Up to 2 hours" },
+    followUp: { label: "Follow-up / routine physiotherapy treatment", price: "£75" },
     cancellation: {
-      label: "Cancellation",
-      note: "TODO — content review required: source material references both a £30 fixed cancellation fee and a 50% charge where less than 48 hours' notice is given. Cancellation policy wording requires final client confirmation before production launch.",
+      label: "Cancellation fee",
+      price: "£30",
+      note: "Where less than 48 hours' notice is given",
     },
     noShow: { label: "No-show", price: "£60" },
   },
 
-  /**
-   * TODO (content review): as above, equine cancellation wording is
-   * ambiguous between a fixed £40 fee and a 50% charge under 48 hours.
-   */
   equinePricing: {
-    initial: { label: "Initial visit and physiotherapy treatment", price: "£80", note: "Up to 2 hours" },
-    followUp: { label: "Follow-up / routine treatment", price: "£70" },
+    initial: { label: "Initial visit and physiotherapy treatment", price: "£85", note: "Up to 2 hours" },
+    followUp: { label: "Follow-up / routine treatment", price: "£75" },
     cancellation: {
       label: "Cancellation fee",
       price: "£40",
-      note: "TODO — content review required: source material references both a fixed £40 cancellation fee and a 50% charge where less than 48 hours' notice is given. Cancellation policy wording requires final client confirmation before production launch.",
+      note: "Where less than 48 hours' notice is given",
     },
     noShow: { label: "No-show", price: "£60" },
     multiHorseNote: "Discounted pricing may be available when two or more horses are booked for the same date.",

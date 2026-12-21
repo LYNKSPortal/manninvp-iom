@@ -2,11 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Dog, PawPrint } from "lucide-react";
+import { Dog } from "lucide-react";
+import { HorseIcon } from "@/components/icons/HorseIcon";
 
 const OPTIONS = [
   { label: "Book for my dog", href: "/canine-registration", icon: Dog },
-  { label: "Book for my horse", href: "/equine-registration", icon: PawPrint },
+  { label: "Book for my horse", href: "/equine-registration", icon: HorseIcon },
 ];
 
 export function BookingChoice({

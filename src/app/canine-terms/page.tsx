@@ -3,7 +3,6 @@ import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/sections/PageHero";
 import { PricingSummary } from "@/components/sections/PricingSummary";
 import { LegalSection } from "@/components/sections/LegalSection";
-import { ReviewFlag } from "@/components/ui/ReviewFlag";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/siteConfig";
 
@@ -32,13 +31,10 @@ export default function CanineTermsPage() {
             rows={[
               caninePricing.initial,
               caninePricing.followUp,
-              { label: caninePricing.cancellation.label, note: undefined },
+              caninePricing.cancellation,
               caninePricing.noShow,
             ]}
           />
-          <div className="mt-4">
-            <ReviewFlag>{caninePricing.cancellation.note}</ReviewFlag>
-          </div>
           <p className="mt-4 text-sm text-[#808080]">
             Payment accepted: {paymentOptions.join(", ")}.
           </p>
@@ -97,11 +93,6 @@ export default function CanineTermsPage() {
                 the appointment can be discussed or rearranged as
                 appropriate.
               </p>
-              <ReviewFlag>
-                TODO — content review required: confirm whether references to
-                a 24-hour notice period for illness / infection situations
-                should remain in the published terms.
-              </ReviewFlag>
             </LegalSection>
 
             <LegalSection title="Fees">
@@ -116,7 +107,14 @@ export default function CanineTermsPage() {
             </LegalSection>
 
             <LegalSection title="Cancellation policy">
-              <ReviewFlag>{caninePricing.cancellation.note}</ReviewFlag>
+              <p>
+                Please give at least 48 hours&apos; notice if you need to
+                cancel or rearrange an appointment. A cancellation fee of
+                {caninePricing.cancellation.price} applies where less than 48
+                hours&apos; notice is given, and the no-show fee of
+                {" "}{caninePricing.noShow.price} applies where an appointment
+                is missed without notice.
+              </p>
             </LegalSection>
 
             <LegalSection title="Treatment safety">

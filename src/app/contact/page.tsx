@@ -5,7 +5,8 @@ import { ContactMethods } from "@/components/ui/ContactMethods";
 import { OpeningHours } from "@/components/ui/OpeningHours";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/siteConfig";
-import { Dog, PawPrint, House, Tent } from "lucide-react";
+import { Dog, House, Tent } from "lucide-react";
+import { HorseIcon } from "@/components/icons/HorseIcon";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -49,7 +50,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <h3 className="flex items-center gap-2 text-base font-semibold text-[#55565d]">
-                  <PawPrint size={16} aria-hidden="true" /> Large animals
+                  <HorseIcon size={16} aria-hidden="true" /> Large animals
                 </h3>
                 <p className="mt-1 text-[15px] leading-relaxed text-[#808080]">
                   Large animals, predominantly horses, are treated at their
@@ -83,7 +84,7 @@ export default function ContactPage() {
                   <Dog size={18} aria-hidden="true" /> Book for my dog
                 </Button>
                 <Button href="/equine-registration" variant="secondary" fullWidthOnMobile>
-                  <PawPrint size={18} aria-hidden="true" /> Book for my horse
+                  <HorseIcon size={18} aria-hidden="true" /> Book for my horse
                 </Button>
               </div>
               <a

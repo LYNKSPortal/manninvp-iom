@@ -3,7 +3,8 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Dog, PawPrint } from "lucide-react";
+import { Menu, X, Dog } from "lucide-react";
+import { HorseIcon } from "@/components/icons/HorseIcon";
 import { siteConfig } from "@/lib/siteConfig";
 
 export function MobileNav() {
@@ -88,7 +89,7 @@ export function MobileNav() {
                 onClick={() => setOpen(false)}
                 className="flex min-h-[52px] items-center justify-center gap-2 rounded-[12px] border-2 border-[#37a1b2] px-5 text-[15px] font-semibold text-[#37a1b2]"
               >
-                <PawPrint size={19} aria-hidden="true" /> Book for my horse
+                <HorseIcon size={19} aria-hidden="true" /> Book for my horse
               </Link>
             </div>
             <a

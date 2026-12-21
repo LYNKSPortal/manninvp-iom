@@ -1,6 +1,7 @@
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
-import { Dog, PawPrint, Mail } from "lucide-react";
+import { Dog, Mail } from "lucide-react";
+import { HorseIcon } from "@/components/icons/HorseIcon";
 
 export function ContactCTASection() {
   return (
@@ -28,7 +29,7 @@ export function ContactCTASection() {
             className="!bg-white !text-[#37a1b2] !border-white hover:!bg-[#f0f9fc]"
             fullWidthOnMobile
           >
-            <PawPrint size={18} aria-hidden="true" /> Book for my horse
+            <HorseIcon size={18} aria-hidden="true" /> Book for my horse
           </Button>
           <Button
             href="/contact"

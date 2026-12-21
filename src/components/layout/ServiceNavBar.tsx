@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Dog, PawPrint, Stethoscope } from "lucide-react";
+import { PawPrint, Stethoscope } from "lucide-react";
+import { HorseIcon } from "@/components/icons/HorseIcon";
 import { siteConfig } from "@/lib/siteConfig";
 
-const ICONS = { canine: Dog, equine: PawPrint, referral: Stethoscope } as const;
+const ICONS = { canine: PawPrint, equine: HorseIcon, referral: Stethoscope } as const;
 
 export function ServiceNavBar() {
   const pathname = usePathname();

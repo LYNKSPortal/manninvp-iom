@@ -3,7 +3,6 @@ import { Container } from "@/components/ui/Container";
 import { PageHero } from "@/components/sections/PageHero";
 import { PricingSummary } from "@/components/sections/PricingSummary";
 import { LegalSection } from "@/components/sections/LegalSection";
-import { ReviewFlag } from "@/components/ui/ReviewFlag";
 import { Button } from "@/components/ui/Button";
 import { siteConfig } from "@/lib/siteConfig";
 
@@ -32,13 +31,10 @@ export default function EquineTermsPage() {
             rows={[
               equinePricing.initial,
               equinePricing.followUp,
-              { label: equinePricing.cancellation.label, price: equinePricing.cancellation.price },
+              equinePricing.cancellation,
               equinePricing.noShow,
             ]}
           />
-          <div className="mt-4">
-            <ReviewFlag>{equinePricing.cancellation.note}</ReviewFlag>
-          </div>
           <p className="mt-4 text-sm text-[#808080]">{equinePricing.multiHorseNote}</p>
           <p className="mt-2 text-sm text-[#808080]">
             Payment accepted: {paymentOptions.join(", ")}.
@@ -95,11 +91,6 @@ export default function EquineTermsPage() {
                 the appointment can be discussed or rearranged as
                 appropriate.
               </p>
-              <ReviewFlag>
-                TODO — content review required: confirm whether references to
-                a 24-hour notice period for illness / infection situations
-                should remain in the published terms.
-              </ReviewFlag>
             </LegalSection>
 
             <LegalSection title="Fees">
@@ -116,7 +107,14 @@ export default function EquineTermsPage() {
             </LegalSection>
 
             <LegalSection title="Cancellation policy">
-              <ReviewFlag>{equinePricing.cancellation.note}</ReviewFlag>
+              <p>
+                Please give at least 48 hours&apos; notice if you need to
+                cancel or rearrange an appointment. A cancellation fee of
+                {equinePricing.cancellation.price} applies where less than 48
+                hours&apos; notice is given, and the no-show fee of
+                {" "}{equinePricing.noShow.price} applies where an appointment
+                is missed without notice.
+              </p>
             </LegalSection>
 
             <LegalSection title="Treatment safety">
