@@ -36,8 +36,19 @@ export function MobileNav() {
           role="dialog"
           aria-modal="true"
           aria-label="Site navigation"
-          className="fixed inset-0 top-[160px] z-40 flex flex-col bg-white sm:top-[184px]"
+          className="fixed inset-0 z-50 flex flex-col bg-white"
         >
+          <div className="flex items-center justify-between border-b border-[#eef4f6] px-5 py-4">
+            <span className="text-[17px] font-bold text-[#55565d]">Menu</span>
+            <button
+              type="button"
+              aria-label="Close menu"
+              onClick={() => setOpen(false)}
+              className="flex h-11 w-11 items-center justify-center rounded-[10px] text-[#55565d] hover:bg-[#f0f9fc] hover:text-[#37a1b2]"
+            >
+              <X size={26} aria-hidden="true" />
+            </button>
+          </div>
           <nav className="flex-1 overflow-y-auto px-5 pt-4 pb-6">
             <ul className="flex flex-col gap-1">
               {siteConfig.navigation.map((item) => {
